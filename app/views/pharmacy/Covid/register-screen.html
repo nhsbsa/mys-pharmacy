@@ -1,0 +1,81 @@
+<!-- Use this page as the index for your project -->
+
+<!-- ADDING CUSTOM CSS - Add your custom CSS or Sass in /app/assets/sass/main.scss -->
+
+<!-- Extends the layout from /views/layout.html -->
+{% extends 'layout.html' %}
+<!--
+  In /views/layout.html you can:
+    - change the header and footer
+    - add custom CSS and JavaScript
+-->
+<!-- Set the page title inside the pageTitle block -->
+{% block pageTitle %}
+Coronavirus (COVID-19) Vaccination Service
+{% endblock %}
+
+<!-- Breadcrumb goes inside the beforeContent block -->
+{% block beforeContent %}
+
+{% endblock %}
+
+<!-- Your page content goes inside the content block -->
+<!-- More info and code for the page layout can be found at https://service-manual.nhs.uk/design-system/styles/layout -->
+{% block content %}
+
+{{ backLink({
+  href: 'javascript:history.back()',
+  text: 'Back'
+}) }}
+<br>
+
+<div class="nhsBSA-sidebar-container">
+
+  <div class="nhsBSA-sidebar-wrapper">
+    <div class="nhsBSA-sidebar-content">
+      <div class="nhsuk-width-container">
+        <div class="nhsuk-main-wrapper" id="maincontent">
+          <div class="nhsuk-grid-row">
+            <div class="nhsuk-grid-column-full">
+
+
+
+
+              <header>
+                <h1>
+                  Register for the COVID-19 vaccination service
+                  <span class="nhsuk-caption-xl nhsuk-caption--bottom"></span>
+                </h1>
+              </header>
+
+              <p>The community pharmacy seasonal COVID-19 vaccination service is an advanced service that offers and administers a COVID-19 vaccine to all adult eligible cohorts through community pharmacies. You must register your pharmacy to provide this advanced service. </p>
+
+<p>Register your pharmacy to provide this advanced service. By registering, you are confirming that you are:</p>
+             
+                 
+<ul>
+  <li>ready to provide the service in line with the requirements of the <a href="">service specification</a></li>
+  <li>registering for the ability to claim payment for the provision of this service</li>
+</ul>
+
+              <a href="covid-select-month" class="nhsuk-button">Register</a>
+
+              <br>
+              <br>
+
+
+              
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+{% endblock %}
